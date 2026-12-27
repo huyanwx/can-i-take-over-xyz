@@ -22,7 +22,7 @@ jobs:
       - name: Sync upstream master to fork main
         env:
           UPSTREAM_REPO: https://github.com/EdOverflow/can-i-take-over-xyz.git
-          UPSTREAM_BRANCH: main
+          UPSTREAM_BRANCH: master
           TARGET_BRANCH: sync
         run: |
           git config user.name "github-actions[bot]"
